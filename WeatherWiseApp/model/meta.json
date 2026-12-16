@@ -1,0 +1,24 @@
+{
+  "fitur": [
+    "relative_humidity_2m_mean",
+    "dew_point_2m_mean",
+    "surface_pressure_mean",
+    "cloud_cover_mean",
+    "cape_mean",
+    "wind_speed_10m_max",
+    "wind_gusts_10m_max",
+    "hujan_lag3",
+    "hujan_lag4",
+    "hujan_lag5",
+    "hujan_roll3_lag3",
+    "jam_hujan_lag3",
+    "bulan_sin",
+    "bulan_cos"
+  ],
+  "ambang": {
+    "sangat_rentan": 0.013978550210595131,
+    "rentan": 0.026955338194966316,
+    "cukup_tahan": 0.049692973494529724
+  },
+  "scale_pos_weight": 1.0
+}
