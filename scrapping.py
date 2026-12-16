@@ -286,9 +286,9 @@ if menu == "Model & Evaluasi":
     st.caption("XGBoost dipilih karena rata-ratanya tertinggi dan paling cepat dilatih. Selisihnya dengan "
                "Random Forest kecil, masih dalam rentang variasi antar periode.")
     st.markdown("### Ambang per kelompok")
-    st.table([{"Kelompok": label[k], "Ambang skor": f"{AMBANG[k]:.1%}",
+    st.table([{"Kelompok": label[k], "Mulai Sedang (skor)": f"{AMBANG[k] * 100:.1f}",
                "Hujan lebat yang diperingatkan": f"sekitar {TERTANGKAP[k]}%"} for k in label])
-    st.write(f"Level Tinggi dipakai bila skor minimal {TINGGI_MIN:.0%}, sama untuk semua kelompok.")
+    st.write(f"Level Tinggi dipakai bila skor minimal {TINGGI_MIN * 100:.0f}, sama untuk semua kelompok.")
     st.markdown("### Keterbatasan")
     st.markdown("- Data hujan berasal dari Open-Meteo, bukan alat ukur di lapangan.\n"
                 "- Hasil berlaku per wilayah, bukan per titik.\n"
