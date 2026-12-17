@@ -38,7 +38,7 @@ BENAR = {"sangat_rentan": {"Rendah": 2, "Sedang": 7, "Tinggi": 48},
          "rentan": {"Rendah": 2, "Sedang": 10, "Tinggi": 48},
          "cukup_tahan": {"Rendah": 3, "Sedang": 12, "Tinggi": 48}}
 # Dari 100 hari hujan lebat, berapa yang diberi level Sedang/Tinggi (data validasi)
-TERTANGKAP = {"sangat_rentan": 90, "rentan": 80, "cukup_tahan": 70}
+TERTANGKAP = {"sangat_rentan": 92.8, "rentan": 78.3, "cukup_tahan": 68.4}
 WARNA = {"Rendah": "#2e8b6f", "Sedang": "#d99a1b", "Tinggi": "#c0392b"}
 IKON = {"Rendah": "🟢", "Sedang": "🟡", "Tinggi": "🔴"}
 SARAN = {"Rendah": "Kegiatan bisa berjalan seperti rencana. Tetap cek lagi di hari-H.",
